@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Оксана Куляхтина — визуальный дизайн, AI-визуализация, ретушь</title>
+<meta name="description" content="Портфолио Оксаны Куляхтиной: AI-визуализация мебели и интерьеров, карточки товаров для маркетплейсов, предметная ретушь, 3D-моделирование.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f7f2e8'/%3E%3Cpath d='M50 8 57 43 92 50 57 57 50 92 43 57 8 50 43 43Z' fill='%23262220'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f7f2e8;
+    --paper-2:#efe6d5;
+    --ink:#262220;
+    --muted:#6d6257;
+    --olive:#4f5a3f;
+    --olive-deep:#3b4430;
+    --gold:#9c7b45;
+    --line:rgba(38,34,32,.14);
+    --serif:"Cormorant Garamond",Georgia,serif;
+    --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background-color:var(--paper);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.22'/%3E%3C/svg%3E");
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1220px;margin:0 auto;padding:0 28px}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,242,232,.82);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .shield{
+    width:38px;height:44px;flex:none;display:grid;place-items:center;
+    background:var(--ink);color:var(--paper);
+    border-radius:6px 6px 14px 14px / 6px 6px 20px 20px;
+    font-family:var(--serif);font-size:15px;letter-spacing:.5px;
+  }
+  .brand span{font-family:var(--serif);font-size:20px;letter-spacing:.3px}
+  nav{display:flex;gap:28px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+  nav a{text-decoration:none;color:var(--muted);transition:color .2s}
+  nav a:hover{color:var(--ink)}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:12px 22px;border:1px solid var(--ink);border-radius:999px;
+    text-decoration:none;font-size:14px;letter-spacing:.04em;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .btn:hover{background:var(--ink);color:var(--paper)}
+  .btn--solid{background:var(--ink);color:var(--paper)}
+  .btn--solid:hover{background:var(--olive-deep);border-color:var(--olive-deep);color:var(--paper)}
+
+  /* ---------- Stars ---------- */
+  .star{position:absolute;pointer-events:none;color:var(--gold);opacity:.85}
+  .star svg{width:100%;height:100%;display:block;fill:currentColor}
+  .star--ink{color:var(--ink)}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;padding:88px 0 96px}
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:64px;align-items:center;position:relative;z-index:2}
+  .eyebrow{
+    font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);
+    display:flex;align-items:center;gap:12px;margin-bottom:26px;
+  }
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold);display:block}
+  h1{
+    font-family:var(--serif);font-weight:500;margin:0;
+    font-size:clamp(48px,7.4vw,96px);line-height:.95;letter-spacing:-.01em;
+  }
+  .hero-sub{
+    font-family:var(--serif);font-size:clamp(22px,2.5vw,32px);
+    line-height:1.25;margin:26px 0 14px;color:var(--olive-deep);font-weight:400;
+  }
+  .hero-text{color:var(--muted);max-width:44ch;margin:0 0 34px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+  .hero-art{position:relative}
+  .arch{
+    border-radius:220px 220px 14px 14px;
+    overflow:hidden;border:1px solid var(--line);
+    box-shadow:0 26px 60px -30px rgba(38,34,32,.45);
+    background:var(--paper-2);
+  }
+  .arch img{width:100%;height:auto}
+  .hero-art .star--a{width:56px;height:56px;top:-26px;left:-18px}
+  .hero-art .star--b{width:30px;height:30px;top:38px;right:-6px}
+  .hero-art .star--c{width:22px;height:22px;bottom:40px;left:-34px}
+  .hero .star--bg1{width:70px;height:70px;top:40px;right:8%;opacity:.25}
+  .hero .star--bg2{width:26px;height:26px;bottom:70px;left:6%;opacity:.35}
+
+  /* ---------- Section heads ---------- */
+  section{position:relative}
+  .sec{padding:96px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px;flex-wrap:wrap}
+  .sec-title{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4.6vw,58px);line-height:1.05;margin:0}
+  .sec-note{color:var(--muted);max-width:38ch;font-size:15px;margin:0}
+  .rule{height:1px;background:var(--line)}
+
+  /* ---------- Works ---------- */
+  .works{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 30px}
+  .card{display:flex;flex-direction:column;text-decoration:none;position:relative}
+  .card-media{
+    border-radius:16px;overflow:hidden;border:1px solid var(--line);
+    background:var(--paper-2);position:relative;
+  }
+  .card-media img{width:100%;height:auto;transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+  .card:hover .card-media img{transform:scale(1.035)}
+  .card-body{display:flex;gap:16px;padding:20px 4px 0}
+  .num{font-family:var(--serif);font-size:20px;color:var(--gold);line-height:1.3;min-width:34px}
+  .card h3{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.15;margin:0 0 6px}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .card .more{
+    display:inline-flex;align-items:center;gap:8px;margin-top:12px;
+    font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);
+    border-bottom:1px solid var(--line);padding-bottom:4px;transition:border-color .2s,gap .2s;
+  }
+  .card:hover .more{border-color:var(--ink);gap:12px}
+  .badge{
+    position:absolute;top:16px;left:16px;z-index:3;
+    background:var(--paper);border:1px solid var(--line);color:var(--ink);
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    padding:7px 14px;border-radius:999px;
+  }
+  .card--soon{cursor:default}
+  .card--soon .card-media img{filter:saturate(.92)}
+
+  /* ---------- About ---------- */
+  .about{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .about p{font-size:18px;line-height:1.7;color:#3a342e;margin:0 0 18px}
+  .about p:last-child{margin-bottom:0}
+  .skills{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px}
+  .skill h4{
+    margin:0 0 8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;
+  }
+  .skill p{margin:0;font-size:15px;color:var(--muted);line-height:1.55}
+  .tools{margin-top:34px;display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    font-size:13px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:#4a433c;background:rgba(255,255,255,.45);
+  }
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--olive-deep);color:#f3ecdd;position:relative;overflow:hidden}
+  .contact .wrap{padding-top:96px;padding-bottom:96px;position:relative;z-index:2}
+  .contact .eyebrow{color:#c9b58a}
+  .contact .eyebrow::before{background:#c9b58a}
+  .contact h2{
+    font-family:var(--serif);font-weight:500;font-size:clamp(38px,5.6vw,72px);line-height:1.02;margin:0 0 20px;max-width:16ch;
+  }
+  .contact p{color:#cfc7b6;max-width:52ch;margin:0 0 36px}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:14px}
+  .btn--light{border-color:#f3ecdd;color:#f3ecdd}
+  .btn--light:hover{background:#f3ecdd;color:var(--olive-deep)}
+  .contact .star--d{width:90px;height:90px;top:60px;right:8%;color:#c9b58a;opacity:.35}
+  .contact .star--e{width:28px;height:28px;bottom:80px;right:16%;color:#c9b58a;opacity:.5}
+
+  /* ---------- Footer ---------- */
+  footer{padding:34px 0;font-size:13px;color:var(--muted)}
+  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  .foot a{text-decoration:none;border-bottom:1px solid var(--line)}
+
+  /* ---------- Reveal ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.6,.2,1)}
+  .reveal.is-in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    .card:hover .card-media img{transform:none}
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr;gap:44px}
+    .hero{padding:56px 0 64px}
+    .about-grid{grid-template-columns:1fr;gap:36px}
+    .works{gap:28px 22px}
+  }
+  @media (max-width:760px){
+    nav{display:none}
+    .sec{padding:64px 0}
+    .works{grid-template-columns:1fr}
+    .skills{grid-template-columns:1fr}
+    .arch{border-radius:140px 140px 12px 12px}
+    body{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#top">
+      <span class="shield">ОК</span>
+      <span>Оксана Куляхтина</span>
+    </a>
+    <nav>
+      <a href="#works">Работы</a>
+      <a href="#about">Обо мне</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="btn btn--solid" href="#contact">Связаться</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="star star--bg1"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
+    <div class="star star--bg2"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
+
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Портфолио · визуальный дизайн</div>
+        <h1>Оксана<br>Куляхтина</h1>
+        <p class="hero-sub">Создаю образы для мебели и пространств.</p>
+        <p class="hero-text">Предметная фотография, AI-визуализация, карточки товаров для маркетплейсов, ретушь и 3D.</p>
+        <div class="hero-actions">
+          <a class="btn btn--solid" href="#works">Смотреть работы</a>
+          <a class="btn" href="#contact">Написать</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="arch">
+          <img src="images/work-ai-interiors.jpg" alt="Интерьерные AI-визуализации мебели: столовая, гостиная, рабочее место">
+        </div>
+        <div class="star star--a"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
+        <div class="star star--b"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
+        <div class="star star--c"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="sec" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">Избранные работы</h2>
+        <p class="sec-note">Проекты открываются на Behance. Новые серии добавляю по мере готовности.</p>
+      </div>
+
+      <div class="works">
+
+        <!-- 01 NEW PROJECT -->
+        <article class="card card--soon reveal">
+          <span class="badge">Скоро</span>
+          <div class="card-media">
+            <img src="images/work-marketplace.jpg" alt="Карточки товаров на маркетплейсы — обложка будущего проекта">
+          </div>
+          <div class="card-body">
+            <div class="num">01</div>
+            <div>
+              <h3>Карточки товаров на маркетплейсы</h3>
+              <p>Инфографика, характеристики, схемы габаритов и серии слайдов для мебельных карточек.</p>
+              <span class="more">В работе</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <a class="card reveal" href="https://www.behance.net/gallery/252777535/AI3Dvizualizator-mebeli-i-intererov-dlja-e-commerce" target="_blank" rel="noopener">
+          <div class="card-media">
+            <img src="images/work-ai-interiors.jpg" alt="Интерьерные AI-визуализации мебели">
+          </div>
+          <div class="card-body">
+            <div class="num">02</div>
+            <div>
+              <h3>Интерьерная AI-визуализация</h3>
+              <p>Мебель в интерьерах: столовая, гостиная и рабочее место.</p>
+              <span class="more">Смотреть проект ↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- 03 -->
+        <a class="card reveal" href="https://www.behance.net/gallery/252843527/AI3Dvizualizator-mebeli-i-intererov-dlja-e-commerce" target="_blank" rel="noopener">
+          <div class="card-media">
+            <img src="images/work-ai-commode.jpg" alt="AI-визуализация комода и стеллажа в интерьере">
+          </div>
+          <div class="card-body">
+            <div class="num">03</div>
+            <div>
+              <h3>Комод и стеллаж в интерьере</h3>
+              <p>AI-визуализация предметов: материалы, декор и атмосфера комнаты.</p>
+              <span class="more">Смотреть проект ↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- 04 -->
+        <a class="card reveal" href="https://www.behance.net/gallery/254651331/E-commerce-retush-perekras-tekstury-AI-vizualizacija" target="_blank" rel="noopener">
+          <div class="card-media">
+            <img src="images/work-retouch.jpg" alt="Предметная ретушь, перекрас и работа с фактурами">
+          </div>
+          <div class="card-body">
+            <div class="num">04</div>
+            <div>
+              <h3>Предметная ретушь и фактуры</h3>
+              <p>Перекрас обивки, работа с материалами, устранение дефектов изображения.</p>
+              <span class="more">Смотреть проект ↗</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- 05 -->
+        <a class="card reveal" href="https://www.behance.net/gallery/256053285/3D-modelirovanie-dlja-3D-pechati" target="_blank" rel="noopener">
+          <div class="card-media">
+            <img src="images/work-3d.jpg" alt="3D-модели для печати и камнеобработки">
+          </div>
+          <div class="card-body">
+            <div class="num">05</div>
+            <div>
+              <h3>3D-модели для печати</h3>
+              <p>Модели для 3D-печати и камнеобработки: ваза в античном стиле, подставка, медведь.</p>
+              <span class="more">Смотреть проект ↗</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap sec">
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="eyebrow">Обо мне</div>
+          <h2 class="sec-title" style="margin-bottom:26px">Дизайн, который<br>работает на продажи</h2>
+          <p>Контент-дизайнер и AI-визуализатор с опытом работы в мебельных компаниях TetChair и Stool Group. Создаю интерьерные изображения, карточки товаров, инфографику и рекламные материалы для e-commerce.</p>
+          <p>Самостоятельно веду подготовку визуального контента — от предметной съёмки и ретуши до готовых макетов. Совмещаю фотографию, 3D и генеративный ИИ, проверяя точность формы, цвета и фактуры товара.</p>
+        </div>
+
+        <div class="reveal">
+          <div class="skills">
+            <div class="skill">
+              <h4>Визуализация</h4>
+              <p>Интерьерные сцены, предметная съёмка, постановка света, композиция.</p>
+            </div>
+            <div class="skill">
+              <h4>E-commerce</h4>
+              <p>Карточки товаров, инфографика, баннеры, рекламные материалы.</p>
+            </div>
+            <div class="skill">
+              <h4>Ретушь</h4>
+              <p>Перекрас, работа с фактурами, цветокоррекция, устранение дефектов.</p>
+            </div>
+            <div class="skill">
+              <h4>3D и автоматизация</h4>
+              <p>Моделирование и сцены в Blender, экшены Photoshop, Python-скрипты.</p>
+            </div>
+          </div>
+
+          <div class="tools">
+            <span class="chip">Figma</span>
+            <span class="chip">Photoshop</span>
+            <span class="chip">Illustrator</span>
+            <span class="chip">Blender</span>
+            <span class="chip">After Effects</span>
+            <span class="chip">ChatGPT</span>
+            <span class="chip">Nano Banana</span>
+            <span class="chip">Python</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="star star--d"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
+    <div class="star star--e"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
+
+    <div class="wrap">
+      <div class="eyebrow">Контакты</div>
+      <h2>Давайте создадим что-нибудь прекрасное</h2>
+      <p>Открыта к предложениям по визуальному контенту для мебельных брендов и e-commerce: визуализация, карточки товаров, ретушь, рекламные материалы.</p>
+      <div class="contact-actions">
+        <a class="btn btn--light" href="https://t.me/okgin" target="_blank" rel="noopener">Telegram @okgin</a>
+        <a class="btn btn--light" href="mailto:oxana.kulyahtina@yandex.ru">oxana.kulyahtina@yandex.ru</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Оксана Куляхтина</span>
+    <span>
+      <a href="https://www.behance.net/" target="_blank" rel="noopener">Behance</a>
+      &nbsp;·&nbsp;
+      <a href="https://t.me/okgin" target="_blank" rel="noopener">Telegram</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
+
+</body>
+</html>
