@@ -90,9 +90,9 @@
   }
   .hero-text{color:var(--muted);max-width:44ch;margin:0 0 34px}
   .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
-  .hero-art{position:relative}
+  .hero-art{position:relative;width:100%;max-width:470px;margin-left:auto}
   .arch{
-    border-radius:220px 220px 14px 14px;
+    border-radius:50% 50% 18px 18px / 42% 42% 18px 18px;
     overflow:hidden;border:1px solid var(--line);
     box-shadow:0 26px 60px -30px rgba(38,34,32,.45);
     background:var(--paper-2);
@@ -195,7 +195,8 @@
     .sec{padding:64px 0}
     .works{grid-template-columns:1fr}
     .skills{grid-template-columns:1fr}
-    .arch{border-radius:140px 140px 12px 12px}
+    .hero-art{max-width:360px;margin:0 auto}
+    .arch{border-radius:50% 50% 14px 14px / 40% 40% 14px 14px}
     body{font-size:16px}
   }
 </style>
@@ -238,7 +239,7 @@
 
       <div class="hero-art">
         <div class="arch">
-          <img src="images/work-ai-interiors.jpg" alt="Интерьерные AI-визуализации мебели: столовая, гостиная, рабочее место">
+          <img src="images/oksana.jpg" alt="Оксана Куляхтина">
         </div>
         <div class="star star--a"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
         <div class="star star--b"><svg viewBox="0 0 100 100"><path d="M50 2 57.5 42.5 98 50 57.5 57.5 50 98 42.5 57.5 2 50 42.5 42.5Z"/></svg></div>
@@ -409,7 +410,7 @@
       <p>Открыта к предложениям по визуальному контенту для мебельных брендов и e-commerce: визуализация, карточки товаров, ретушь, рекламные материалы.</p>
       <div class="contact-actions">
         <a class="btn btn--light" href="https://t.me/okgin" target="_blank" rel="noopener">Telegram @okgin</a>
-        <a class="btn btn--light" href="mailto:oxana.kulyahtina@yandex.ru">oxana.kulyahtina@yandex.ru</a>
+        <a class="btn btn--light" href="/cdn-cgi/l/email-protection#0b64736a656a25607e67726a637f62656a4b726a656f6e7325797e"><span class="__cf_email__" data-cfemail="98f7e0f9f6f9b6f3edf4e1f9f0ecf1f6f9d8e1f9f6fcfde0b6eaed">[email&#160;protected]</span></a>
       </div>
     </div>
   </section>
@@ -427,7 +428,7 @@
   </div>
 </footer>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (e.isIntersecting) {
